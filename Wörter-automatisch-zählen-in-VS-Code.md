@@ -106,7 +106,7 @@ Zusätzlich oder stattdessen kann man auch die Wörteranzahl in einer CSV-Datei 
 
 ### Detailinformationen über gezählte Wörter
 
-Um zusätzlich auch Details zu Wörtezählung in Form einer `word-counts.json` zu erhalten:
+Um zusätzlich auch Details zu Wörterzählung in Form einer `word-counts.json` zu erhalten:
 
 1. Den JSON-Content in der `settings.json` durch den untenstehenden erweitern:
 
