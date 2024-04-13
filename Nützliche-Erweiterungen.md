@@ -31,7 +31,7 @@ Die Doku zur Extension findet sich [hier](https://valentjn.github.io/ltex/settin
 
 ### Anmerkungen mit Todo Tree
 
-Die Extension *[Todo tree](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree)* durchsucht alle Textdateien nach Wörtern wie *TODO* und ermöglicht es, diese Stellen später schnell wiederzufinen.
+Die Extension *[Todo Tree](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree)* durchsucht alle Textdateien nach Wörtern wie *TODO* und ermöglicht es, diese Stellen später schnell wiederzufinen.
 
 Zur Verwendung mit dieser Vorlage empfiehlt sich folgende Änderung in den VS Code-Einstellungen:
 
