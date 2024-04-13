@@ -4,6 +4,8 @@ Die Ausführung kann fehlschlagen, wenn es Fehler im Dokument gibt oder das PDF-
 
 Bei der Verwendung von macOS oder Linux müssen im JSON-Content alle `\\` durch ein `/` und `copy` durch `cp` ersetzt werden.
 
+#### LaTeX-Befehle werden nicht gefunden
+
 Falls nach der Installation von MikTeX unter Windows die Befehle `pdflatex` etc. nicht funktionieren, muss warscheinlich noch der Installationspfad von MikTex zu den Umgebungsvariablen hinzugefügt werden, damit das Betriebssystem auch weiß, wo es die ausführbaren Dateien zu den Befehlen finden kann. Dies sollte bei der Installation von MikTex automatisch passieren, aber falls sich die Befehle auch nach einem Systemneustart nicht ausführen lassen, kann man folgende Schritte befolgen;
  - Den Installationsordner von MikTex finden (üblicherweise in `C:\Programme` oder `C:\Users\nutzername\AppData\Local\Programs`)
  - Den Unterordner, der u.a. `pdflatex.exe` enthält, finden (üblicherweise in `...\miktex\bin\x64\`)
