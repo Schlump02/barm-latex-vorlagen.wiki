@@ -90,7 +90,7 @@ Zusätzlich oder stattdessen kann man auch die Wörteranzahl in einer CSV-Datei 
 1. im selben Ordner wie die `main.pdf` eine `word-counts.csv` erstellen und den Inhalt `tmp,text,quotes,footnotes` einfügen.
 2. Den JSON-Content in der `settings.json` durch den untenstehenden erweitern:
 
-```
+```json
 ,
         {
             "name": "count words (concise)",
@@ -110,7 +110,7 @@ Um zusätzlich auch Details zu Wörterzählung in Form einer `word-counts.json` 
 
 1. Den JSON-Content in der `settings.json` durch den untenstehenden erweitern:
 
-```
+```json
 ,
         {
             "name": "count words",
