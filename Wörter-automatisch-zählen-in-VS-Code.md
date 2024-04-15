@@ -78,7 +78,7 @@ Anpassung der VS Code-Einstellungen:
     ],
 ```
 
-Bei der Verwendung von macOS oder Linux müssen im JSON-Content alle \\ durch ein / und copy durch cp ersetzt werden.
+Bei der Verwendung von macOS oder Linux müssen im JSON-Content alle `\\` durch ein `/` und `copy` durch `cp` ersetzt werden.
 
 Spätestens nach einem Neustart von VS Code sollte bei jeder normalen LaTeX-Kompilierung die Wörterzählung ausgeführt werden. Wichtig zu erwähnen: der Algorithmus wird erst nach Fertigstellung der PDF ausgeführt - ein Fehler in diesem Schritt kann also keine Auswirkungen auf die PDF-Erstellung mehr haben.
 
@@ -106,8 +106,6 @@ Zusätzlich oder stattdessen kann man auch die Wörteranzahl in einer CSV-Datei 
 ```
 3. nicht vergessen, den Befehl `"count words (concise)",` auch in `"latex-workshop.latex.recipes":` mit ins Rezept zu schreiben.
 
-Bei der Verwendung von macOS oder Linux müssen im JSON-Content alle \\ durch ein / und copy durch cp ersetzt werden.
-
 ### Detailinformationen über gezählte Wörter
 
 Um zusätzlich auch Details zu Wörterzählung in Form einer `word-counts.json` zu erhalten:
@@ -127,7 +125,5 @@ Um zusätzlich auch Details zu Wörterzählung in Form einer `word-counts.json` 
         },
 ```
 2. nicht vergessen, den Befehl `"count words",` auch in `"latex-workshop.latex.recipes":` mit ins Rezept zu schreiben.
-
-Bei der Verwendung von macOS oder Linux müssen im JSON-Content alle \\ durch ein / und copy durch cp ersetzt werden.
 
 Für Fragen, Probleme oder einfach Feedback gerne [kontaktieren](https://jona.codes/imprint/) :)
