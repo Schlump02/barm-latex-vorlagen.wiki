@@ -231,7 +231,7 @@ Auf dieser Seite sind verschiedene Konfigurationen für die Extension LaTeX-Work
             "command": "bash",
             "args": [
                 "-c",
-                "'curl -k https://api.jona.codes/document-intelligence/simple -F file=@main.pdf > word-count-simple.txt'"
+                "curl -k https://api.jona.codes/document-intelligence/simple -F file=@main.pdf > word-count-simple.txt"
             ],
             "env": {}
         }
@@ -285,7 +285,7 @@ Auf dieser Seite sind verschiedene Konfigurationen für die Extension LaTeX-Work
             "command": "bash",
             "args": [
                 "-c",
-                "'curl -k https://api.jona.codes/document-intelligence/concise -F file=@main.pdf >> word-counts.csv'"
+                "curl -k https://api.jona.codes/document-intelligence/concise -F file=@main.pdf >> word-counts.csv"
             ],
             "env": {}
         }
@@ -317,7 +317,7 @@ Auf dieser Seite sind verschiedene Konfigurationen für die Extension LaTeX-Work
             "command": "bash",
             "args": [
                 "-c",
-                "'curl -k https://api.jona.codes/document-intelligence -F file=@main.pdf > word-counts.json'"
+                "curl -k https://api.jona.codes/document-intelligence -F file=@main.pdf > word-counts.json"
             ],
             "env": {}
         }
