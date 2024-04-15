@@ -60,6 +60,8 @@ Auf dieser Seite sind verschiedene Konfigurationen für die Extension LaTeX-Work
     ],
 ```
 
+Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ biber ➞ pdflatex ➞ pdflatex ➞ copyPDF verwendet werden, welche zuvor definiert wurden. Es wird also die MikTex-Engine zum Erstellen der PDF-Datei ausgeführt.
+
 ### Setup für Linux/macOS
 
 ```json
@@ -118,6 +120,8 @@ Auf dieser Seite sind verschiedene Konfigurationen für die Extension LaTeX-Work
         },
     ],
 ```
+
+Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ biber ➞ pdflatex ➞ pdflatex ➞ copyPDF verwendet werden, welche zuvor definiert wurden. Es wird also die MikTex-Engine zum Erstellen der PDF-Datei ausgeführt.
 
 ## simples Wörterzählen
 
