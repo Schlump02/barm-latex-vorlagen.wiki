@@ -11,7 +11,7 @@ Anpassung der VS Code-Einstellungen:
 2. `Open User Settings (JSON)` eingeben und auswählen
 3. Den alten JSON-Content in der `settings.json` durch den untenstehenden ersetzen und abspeichern:
    - [für Windows](https://github.com/Schlump02/barm-latex-vorlagen/wiki/LaTeX%E2%80%90Workshop-Konfigurationen-f%C3%BCr-verschiedene-Plattformen#f%C3%BCr-windows)
-   - [für macOS/linux](https://github.com/Schlump02/barm-latex-vorlagen/wiki/LaTeX%E2%80%90Workshop-Konfigurationen-f%C3%BCr-verschiedene-Plattformen#f%C3%BCr-linuxmacos)
+   - [für macOS/Linux](https://github.com/Schlump02/barm-latex-vorlagen/wiki/LaTeX%E2%80%90Workshop-Konfigurationen-f%C3%BCr-verschiedene-Plattformen#f%C3%BCr-linuxmacos)
 
 Spätestens nach einem Neustart von VS Code sollte bei jeder normalen LaTeX-Kompilierung die Wörterzählung ausgeführt werden. Wichtig zu erwähnen: der Algorithmus wird erst nach Fertigstellung der PDF ausgeführt - ein Fehler in diesem Schritt kann also keine Auswirkungen auf die PDF-Erstellung mehr haben.
 
