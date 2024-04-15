@@ -33,8 +33,8 @@ Zusätzlich oder stattdessen kann man auch die Wörteranzahl in einer CSV-Datei 
 Um zusätzlich auch Details zu Wörterzählung in Form einer `word-counts.json` zu erhalten:
 
 1. Den JSON-Content in der `settings.json` durch den untenstehenden erweitern:
-   - [für Windows](https://github.com/Schlump02/barm-latex-vorlagen/wiki/LaTeX%E2%80%90Workshop-Konfigurationen-f%C3%BCr-verschiedene-Plattformen#f%C3%BCr-windows-2)
-   - [für macOS/linux](https://github.com/Schlump02/barm-latex-vorlagen/wiki/LaTeX%E2%80%90Workshop-Konfigurationen-f%C3%BCr-verschiedene-Plattformen#f%C3%BCr-linuxmacos-2)
+   - [für Windows bzw. für Linux/macOS](https://github.com/Schlump02/barm-latex-vorlagen/wiki/LaTeX%E2%80%90Workshop-Konfigurationen-f%C3%BCr-verschiedene-Plattformen#detailiertes-w%C3%B6rterz%C3%A4hlen)
+
 2. nicht vergessen, den Befehl `"count words",` auch in `"latex-workshop.latex.recipes":` mit ins Rezept zu schreiben.
 
 Für Fragen, Probleme oder einfach Feedback gerne [kontaktieren](https://jona.codes/imprint/) :)
