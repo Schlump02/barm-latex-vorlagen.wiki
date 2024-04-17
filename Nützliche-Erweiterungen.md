@@ -1,4 +1,4 @@
-Für das Schreiben einer Arbeit mithilfe dieser Vorlage in VS Code werden im Folgenden nützliche einige nützliche Erweiterungen vorgestellt.
+Für das Schreiben einer Arbeit mithilfe dieser Vorlage in VS Code werden im Folgenden einige nützliche Erweiterungen vorgestellt.
 
 ### Rechtschreibkorrektur mit LanguageTool
 
@@ -62,4 +62,4 @@ In `todo-tree.general.tags` lassen sich weitere Wörter definieren, nach denen g
 
 Die Doku/README zur Extension findet sich [hier](https://github.com/Gruntfuggly/todo-tree).
 
-bei weiteren Ideen für nützliche Extensions gerne melden :)
+Bei weiteren Ideen für nützliche Extensions gerne melden :)
