@@ -23,7 +23,11 @@ Zur Verwendung mit dieser Vorlage empfiehlt sich folgende Änderung in den VS Co
         "\\subsubsubsection{}": "ignore",
         "\\anhangsec{}": "ignore",
         "\\nocite{}": "ignore",
-        "\\nocite[]{}": "ignore",
+        "\\image{}": "ignore",
+        "\\image[]{}": "ignore",
+        "\\abb{}": "ignore",
+        "\\tab{}": "ignore",
+        "\\anh{}": "ignore",
     },
 ```
 
