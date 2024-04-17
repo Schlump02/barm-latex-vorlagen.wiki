@@ -303,7 +303,7 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
         }
 ```
 
-## detailiertes Wörterzählen
+## detailiertes Wörterzählen (JSON)
 
 ### für Windows
 
