@@ -58,9 +58,11 @@ Auf dieser Seite sind verschiedene Konfigurationen für die Extension LaTeX-Work
             ]
         },
     ],
+    "files.autoSave": "afterDelay",
+    "editor.wordWrap": "on",
 ```
 
-Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ biber ➞ pdflatex ➞ pdflatex ➞ copyPDF verwendet werden, welche zuvor definiert wurden. Es wird also die MikTex-Engine zum Erstellen der PDF-Datei ausgeführt.
+Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ biber ➞ pdflatex ➞ pdflatex ➞ copyPDF verwendet werden, welche zuvor definiert wurden. Es wird also die MikTex-Engine zum Erstellen der PDF-Datei ausgeführt, sobald die Änderungen gespeichert werden. Die Dateien werden automatisch gespeichert, sobald sie für eine Sekunde nicht mehr bearbeitet wurden.
 
 ### Setup für Linux/macOS
 
@@ -119,9 +121,11 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
             ]
         },
     ],
+    "files.autoSave": "afterDelay",
+    "editor.wordWrap": "on",
 ```
 
-Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ biber ➞ pdflatex ➞ pdflatex ➞ copyPDF verwendet werden, welche zuvor definiert wurden. Es wird also die MikTex-Engine zum Erstellen der PDF-Datei ausgeführt.
+Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ biber ➞ pdflatex ➞ pdflatex ➞ copyPDF verwendet werden, welche zuvor definiert wurden. Es wird also die MikTex-Engine zum Erstellen der PDF-Datei ausgeführt, sobald die Änderungen gespeichert werden. Die Dateien werden automatisch gespeichert, sobald sie für eine Sekunde nicht mehr bearbeitet wurden.
 
 ## simples Wörterzählen
 
@@ -192,6 +196,8 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
             ]
         },
     ],
+    "files.autoSave": "afterDelay",
+    "editor.wordWrap": "on",
 ```
 
 ### für Linux/macOS
@@ -261,6 +267,8 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
             ]
         },
     ],
+    "files.autoSave": "afterDelay",
+    "editor.wordWrap": "on",
 ```
 
 ## Wörterzählen in eine CSV
