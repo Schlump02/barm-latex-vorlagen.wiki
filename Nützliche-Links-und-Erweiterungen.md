@@ -1,3 +1,9 @@
+### einfach Tabellen erstellen
+
+Tabellen können mit [tablesgenerator.com](https://www.tablesgenerator.com/latex_tables) einfach erstellt und formatiert werden.
+
+## Erweiterungen
+
 Für das Schreiben einer Arbeit mithilfe dieser Vorlage in VS Code werden im Folgenden einige nützliche Erweiterungen vorgestellt.
 
 ### Rechtschreibkorrektur mit LanguageTool
