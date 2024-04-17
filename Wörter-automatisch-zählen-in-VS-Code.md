@@ -27,7 +27,7 @@ Zusätzlich oder stattdessen kann man auch die Wörteranzahl in einer CSV-Datei 
    - [für Windows bzw. für Linux/macOS](https://github.com/Schlump02/barm-latex-vorlagen/wiki/LaTeX%E2%80%90Workshop-Konfigurationen-f%C3%BCr-verschiedene-Plattformen#w%C3%B6rterz%C3%A4hlen-in-eine-csv)
 3. nicht vergessen, den Befehl `"count words (concise)",` auch in `"latex-workshop.latex.recipes":` mit ins Rezept zu schreiben.
 
-### Detailinformationen über gezählte Wörter
+### Detailinformationen über gezählte Wörter (JSON)
 
 Um zusätzlich auch Details zu Wörterzählung in Form einer `word-counts.json` zu erhalten:
 
