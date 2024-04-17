@@ -51,6 +51,7 @@ Zur Verwendung mit dieser Vorlage empfiehlt sich folgende Änderung in den VS Co
     "todo-tree.highlights.defaultHighlight": {
         "background": "#444444"
     },
+    "todo-tree.regex.regex": "(//|#|%|<!--|;|/\\*|^|^[ \\t]*(-|\\d+.))\\s*($TAGS)",
 ```
 
 In `todo-tree.general.tags` lassen sich weitere Wörter definieren, nach denen gesucht werden soll. Beispielhaft wurden neben den Standard-Tags auch `IDEA` zum Merken von Ideen und `RESEARCH` zum Signalisieren, dass an dieser Stelle noch eine Quelle benötigt wird, eingefügt.
