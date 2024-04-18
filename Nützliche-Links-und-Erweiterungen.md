@@ -1,6 +1,6 @@
 ### einfach Tabellen erstellen
 
-Tabellen können mit [tablesgenerator.com](https://www.tablesgenerator.com/latex_tables) einfach erstellt und formatiert werden.
+Tabellen können mit [tablesgenerator.com](https://www.tablesgenerator.com/latex_tables) einfach erstellt und formatiert werden. Um den BA-Vorgaben zu entsprechen, sollte die Option ***Caption below*** im Drop-Down-menü unterhalb des Textfeldes ausgewählt werden.
 
 ## Erweiterungen
 
