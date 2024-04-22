@@ -36,6 +36,8 @@ Zur Verwendung mit dieser Vorlage empfiehlt sich folgende Änderung in den VS Co
         "\\nocite{}": "ignore",
         "\\image{}": "ignore",
         "\\image[]{}": "ignore",
+        "\\customimage{}": "ignore",
+        "\\customimage[]{}": "ignore",
         "\\abb{}": "ignore",
         "\\tab{}": "ignore",
         "\\anh{}": "ignore",
