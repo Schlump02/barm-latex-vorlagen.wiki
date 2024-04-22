@@ -5,7 +5,7 @@ Tabellen können mit [tablesgenerator.com](https://www.tablesgenerator.com/latex
 - der `\caption`-Befehl nach der Erstellung durch `\captionwithfootnotemark` ersetzt werden
 - Schließlich unterhalb der Tabelle die Quelle angeben:
    - `\footnotetext{Quelle: eigene Erstellung}` oder
-   - `\footnotetext{Vgl. \cite[10]{DemoQuelle}}` etc.
+   - `\footnotetext{\cite[10]{DemoQuelle}}` etc.
 
 ## Erweiterungen
 
