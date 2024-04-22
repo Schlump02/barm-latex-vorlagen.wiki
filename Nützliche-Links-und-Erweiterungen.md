@@ -3,9 +3,9 @@
 Tabellen können mit [tablesgenerator.com](https://www.tablesgenerator.com/latex_tables) einfach erstellt und formatiert werden. Um den BA-Vorgaben zu entsprechen, sollten:
 - die Option ***Caption below*** im Drop-Down-Menü unterhalb des Textfeldes ausgewählt werden.
 - der `\caption`-Befehl nach der Erstellung durch `\captionwithfootnotemark` ersetzt werden
-- Schließlich unterhalb der Tabelle die Quelle angegeben werden:
+- Schließlich unterhalb der Tabelle die Quelle angeben:
    - `\footnotetext{Quelle: eigene Erstellung}` oder
-   - `\footcitetext[][6]{DemoQuelle}`
+   - `\footnotetext{Vgl. \cite[10]{DemoQuelle}}` etc.
 
 ## Erweiterungen
 
