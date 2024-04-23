@@ -117,7 +117,6 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
             "tools": [
                 "pdflatex",
                 "copyPDF",
-                "count words (simple)",
             ]
         },
     ],
