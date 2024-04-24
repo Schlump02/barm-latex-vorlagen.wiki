@@ -38,9 +38,9 @@ Zur Verwendung mit dieser Vorlage empfiehlt sich folgende Änderung in den VS Co
         "\\image[]{}{}{}{}{}": "ignore",
         "\\customimage{}{}{}{}": "ignore",
         "\\customimage[]{}{}{}{}": "ignore",
-        "\\abb{}": "ignore",
-        "\\tab{}": "ignore",
-        "\\anh{}": "ignore",
+        "\\abb{}": "dummy",
+        "\\tab{}": "dummy",
+        "\\anh{}": "dummy",
     },
 ```
 
