@@ -1,11 +1,12 @@
 ### einfach Tabellen erstellen
 
 Tabellen können mit [tablesgenerator.com](https://www.tablesgenerator.com/latex_tables) einfach erstellt und formatiert werden. Folgende Schritte werden benötigt, um den BA-Vorgaben zu entsprechen:
-- die Option ***Caption below*** im Drop-Down-Menü unterhalb des Textfeldes auswählen
-- den `\caption`-Befehl nach der Erstellung durch `\captionwithfootnotemark` ersetzen
-- Schließlich unterhalb des `\end{table}`-Befehls die Quelle angeben:
-   - `\footnotetext{Quelle: eigene Erstellung}` oder
-   - `\footnotetext{\cite[10]{DemoQuelle}}` etc.
+  - die Option ***Caption below*** im Drop-Down-Menü unterhalb des Textfeldes auswählen
+  - den `\caption`-Befehl nach der Erstellung durch `\captionwithfootnotemark` ersetzen
+  - den `\centering`-Befehl nach `\begin{table}[H]` ersetzen
+  - Schließlich unterhalb des `\end{table}`-Befehls die Quelle angeben:
+     - `\footnotetext{Quelle: eigene Erstellung}` oder
+     - `\footnotetext{\cite[10]{DemoQuelle}}` etc.
 
 ## Erweiterungen
 
