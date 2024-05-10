@@ -5,7 +5,7 @@ Tabellen können mit [tablesgenerator.com](https://www.tablesgenerator.com/latex
   - Der von der Webseite generierte Tabelleninhalt kann einfach eingefügt werden; also alles von `\begin{tabular}` bis `\end{tabular}`
   - den Rest <strong>nicht</strong> einfügen, sonst kann es zu Fehlern kommen
 
-falls der `\listedtable`-Befehl nicht genutzt werden kann:
+falls der `\listedtable`-Befehl nicht genutzt werden soll:
 - die Option ***Caption below*** im Drop-Down-Menü unterhalb des Textfeldes auswählen
 - den `\caption`-Befehl nach der Erstellung durch `\captionwithfootnotemark` ersetzen
 - den `\centering`-Befehl nach `\begin{table}[H]` ersetzen
