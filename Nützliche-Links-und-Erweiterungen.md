@@ -47,6 +47,9 @@ Zur Verwendung mit dieser Vorlage empfiehlt sich folgende Änderung in den VS Co
         "\\abb{}": "dummy",
         "\\tab{}": "dummy",
         "\\anh{}": "dummy",
+        "\\ac[]{}": "ignore",
+        "\\pageTitle{}": "ignore",
+        "\\listedtable{}": "ignore",
     },
 ```
 
