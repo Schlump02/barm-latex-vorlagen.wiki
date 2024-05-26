@@ -23,7 +23,7 @@ Die vierfache Untergliederung bildet also bereits einen Ausnahmefall. Anstatt ei
 - Ein Kapitel aufspalten
   - also ein bestehendes Unterkapitel als neues Kapitel verwenden, um eine Untergliederungsebene zu sparen.
   - üblicherweise hat eine Bachelorarbeit fünf bis neun Kapitel.
-- Die Strukturierung logisch im text beschreiben, aber nicht durch Überschriften darstellen
+- Die Strukturierung logisch im Text beschreiben, aber nicht durch Überschriften darstellen
   - Eine fünffache Untergliederung kann den Leser schnell verwirren ("Zu welchen Unterkapiteln gehört die Überschrift 2.1.5.3.7?") - ein sinnvoller Text kann hingegen Klarheit schaffen.
   - dies eignet sich besonders für kurze Texte; es wird empfohlen, dass jedes Unterkapitel mindestens sechs Zeilen Text aufweist, um die Untergliederung zu rechtfertigen.
 
