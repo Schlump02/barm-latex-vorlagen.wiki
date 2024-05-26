@@ -18,7 +18,7 @@ Falls nach der Installation von MikTeX unter Windows die Befehle `pdflatex` etc.
 Eine tiefere Untergliederung als bis zum vierfachen Unterkapitel ist prinzipiell möglich. Allerdings schreiben die Richtlinien der BA in Kapitel 2.1.5:
 > Für die Strukturierung der Arbeit [...] [sollten] nur im Ausnahmefall mehr als drei Dezimalstellen verwendet werden.
 
-Die vierfache Untergliederung bildet also bereits einen Ausnahmefall. Anstatt einer fünffachen Untergliederung empfiehlt es sich also, folgende Optionen abzuwägen:
+Die vierfache Untergliederung bildet also bereits einen Ausnahmefall. Anstatt einer fünffachen Untergliederung empfiehlt es sich, folgende Optionen abzuwägen:
 
 - Ein Kapitel aufspalten
   - also ein bestehendes Unterkapitel als neues Kapitel verwenden, um eine Untergliederungsebene zu sparen.
