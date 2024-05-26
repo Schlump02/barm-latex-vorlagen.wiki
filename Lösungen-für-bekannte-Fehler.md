@@ -45,6 +45,7 @@ Die Strukturierung und Untergliederung der Arbeit sollte mit dem akademischen Be
     \subparagraph*{\thesubsubsubsubsection\hspace{1em}\parbox[t]{\subsubsubsubsectionwidth}{#1}\nopagebreak}%
     \leavevmode\\ [1em]
 }
+% set section headings fontsizes, font family (Times New Roman) and line spacing
 \subparagraphfont{\fontsize{12}{14.4}\selectfont\fontfamily{ptm}\selectfont}
 ```
 
