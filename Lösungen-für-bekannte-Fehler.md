@@ -12,3 +12,40 @@ Falls nach der Installation von MikTeX unter Windows die Befehle `pdflatex` etc.
  - Den Unterordner, der u.a. `pdflatex.exe` enthält, finden (üblicherweise in `...\miktex\bin\x64\`)
  - Den gesamten Pfad (nur ohne `pdflatex.exe`) in die Path-Variable eintragen, siehe z.B. [dieses](https://ekiwi-blog.de/19215/path-variable-in-windows-konfigurieren-und-bearbeiten/) Tutorial
  - VS Code oder Rechner neustarten
+
+#### Mehr als vierfache Untergliederung
+
+Eine tiefere Untergliederung als bis zum vierfachen Unterkapitel ist prinzipiell möglich. Allerdings schreiben die Richtlinien der BA in Kapitel 2.1.5:
+> Für die Strukturierung der Arbeit [...] [sollten] nur im Ausnahmefall mehr als drei Dezimalstellen verwendet werden.
+
+Die vierfache Untergliederung bildet also bereits einen Ausnahmefall. Anstatt einer fünffachen Untergliederung empfiehlt es sich also, folgende Optionen abzuwägen:
+
+- Ein Kapitel aufspalten
+  - also ein bestehendes Unterkapitel als neues Kapitel verwenden, um eine Untergliederungsebene zu sparen.
+  - üblicherweise hat eine Bachelorarbeit fünf bis neun Kapitel.
+- Die Strukturierung logisch im text beschreiben, aber nicht durch Überschriften darstellen
+  - Eine fünffache Untergliederung kann den Leser schnell verwirren ("Zu welchen Unterkapiteln gehört die Überschrift 2.1.5.3.7?") - ein sinnvoller Text kann hingegen Klarheit schaffen.
+  - dies eignet sich besonders für kurze Texte; es wird empfohlen, dass jedes Unterkapitel mindestens sechs Zeilen Text aufweist, um die Untergliederung zu rechtfertigen.
+
+Die Strukturierung und Untergliederung der Arbeit sollte mit dem akademischen Betreuer abgesprochen sein. Wenn dieser eine fünffache Untergliederung tatsächlich für sinnvoll erachtet, können folgende Schritte in der `main.tex` unternommen werden, um dies technisch zu ermöglichen:
+- In `\setcounter{secnumdepth}{4}` und `\setcounter{tocdepth}{4}` den Wert 4 auf 5 ändern
+- den `
+``` latex
+% Allow up to 5 levels of sectioning
+\newcounter{subsubsubsubsection}[subsubsubsection]
+\renewcommand{\thesubsubsubsubsection}{\thesubsubsubsection.\arabic{subsubsubsubsection}}
+% indent subsubsubsubsections correctly
+\newlength{\subsubsubsubsectionwidth}
+\setlength{\subsubsubsubsectionwidth}{\linewidth}
+\addtolength{\subsubsubsubsectionwidth}{-5.38em}
+% create subsubsubsubsection command
+\newcommand{\subsubsubsubsection}[1]{%
+    \refstepcounter{subsubsubsubsection}%
+    \addcontentsline{toc}{paragraph}{\protect\numberline{\thesubsubsubsubsection}#1}%
+    \paragraph*{\thesubsubsubsubsection\hspace{1em}\parbox[t]{\subsubsubsubsectionwidth}{#1}\nopagebreak}%
+    \leavevmode\\ [1em]
+}
+```
+
+
+
