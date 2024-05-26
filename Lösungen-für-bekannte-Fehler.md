@@ -37,7 +37,7 @@ Die Strukturierung und Untergliederung der Arbeit sollte mit dem akademischen Be
 % indent subsubsubsubsections correctly
 \newlength{\subsubsubsubsectionwidth}
 \setlength{\subsubsubsubsectionwidth}{\linewidth}
-\addtolength{\subsubsubsubsectionwidth}{-5.38em}
+\addtolength{\subsubsubsubsectionwidth}{-4.5em}
 % create subsubsubsubsection command
 \newcommand{\subsubsubsubsection}[1]{%
     \refstepcounter{subsubsubsubsection}%
