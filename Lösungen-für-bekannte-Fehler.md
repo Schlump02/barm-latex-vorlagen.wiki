@@ -41,10 +41,11 @@ Die Strukturierung und Untergliederung der Arbeit sollte mit dem akademischen Be
 % create subsubsubsubsection command
 \newcommand{\subsubsubsubsection}[1]{%
     \refstepcounter{subsubsubsubsection}%
-    \addcontentsline{toc}{paragraph}{\protect\numberline{\thesubsubsubsubsection}#1}%
-    \paragraph*{\thesubsubsubsubsection\hspace{1em}\parbox[t]{\subsubsubsubsectionwidth}{#1}\nopagebreak}%
+    \addcontentsline{toc}{subparagraph}{\protect\numberline{\thesubsubsubsubsection}#1}%
+    \subparagraph*{\thesubsubsubsubsection\hspace{1em}\parbox[t]{\subsubsubsubsectionwidth}{#1}\nopagebreak}%
     \leavevmode\\ [1em]
 }
+\subparagraphfont{\fontsize{12}{14.4}\selectfont\fontfamily{ptm}\selectfont}
 ```
 
 
