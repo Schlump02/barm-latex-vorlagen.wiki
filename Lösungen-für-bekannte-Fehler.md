@@ -31,7 +31,7 @@ Die Strukturierung und Untergliederung der Arbeit sollte mit dem akademischen Be
 - In `\setcounter{secnumdepth}{4}` und `\setcounter{tocdepth}{4}` den Wert 4 auf 5 ändern
 - den entsprechenden `\subsubsubsubsection`-Befehl implementieren:
 ``` latex
-% Allow up to 5 levels of sectioning
+% define new counter for 5th level of sectioning
 \newcounter{subsubsubsubsection}[subsubsubsection]
 \renewcommand{\thesubsubsubsubsection}{\thesubsubsubsection.\arabic{subsubsubsubsection}}
 % indent subsubsubsubsections correctly
