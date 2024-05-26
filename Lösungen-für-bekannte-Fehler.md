@@ -3,6 +3,7 @@
 Die Ausführung kann fehlschlagen, wenn es Fehler im Dokument gibt oder das PDF-Dokument in einer anderen Anwendung (wie. z.B. dem Adobe Acrobat Reader) geöffnet ist.
 
 Alle dise Sonderzeichen: `# $ % ^ & _ { } ~ \` sollten immer mit einem `\` escaped werden, also `\# \$ \% \^{} \& \_ \{ \} \~{} \textbackslash{}`. Dies gilt auch für die bib.
+Zeichen wie < und > müssen hingegen inerhalb des `\verb|...|`-Befehls getippt werden.
 - Falls dies die Fehlerquelle war, sollte man unbedingt auch alle Dateien im `latex-cache`-Ordner löschen!
 
 ### LaTeX-Befehle werden nicht gefunden
