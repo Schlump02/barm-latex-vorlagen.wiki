@@ -29,7 +29,7 @@ Die vierfache Untergliederung bildet also bereits einen Ausnahmefall. Anstatt ei
 
 Die Strukturierung und Untergliederung der Arbeit sollte mit dem akademischen Betreuer abgesprochen sein. Wenn dieser eine fünffache Untergliederung tatsächlich für sinnvoll erachtet, können folgende Schritte in der `main.tex` unternommen werden, um dies technisch zu ermöglichen:
 - In `\setcounter{secnumdepth}{4}` und `\setcounter{tocdepth}{4}` den Wert 4 auf 5 ändern
-- den `
+- den entsprechenden `\subsubsubsubsection`-Befehl implementieren:
 ``` latex
 % Allow up to 5 levels of sectioning
 \newcounter{subsubsubsubsection}[subsubsubsection]
