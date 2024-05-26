@@ -13,7 +13,7 @@ Falls nach der Installation von MikTeX unter Windows die Befehle `pdflatex` etc.
  - Den gesamten Pfad (nur ohne `pdflatex.exe`) in die Path-Variable eintragen, siehe z.B. [dieses](https://ekiwi-blog.de/19215/path-variable-in-windows-konfigurieren-und-bearbeiten/) Tutorial
  - VS Code oder Rechner neustarten
 
-#### Mehr als vierfache Untergliederung
+## Mehr als vierfache Untergliederung
 
 Eine tiefere Untergliederung als bis zum vierfachen Unterkapitel ist prinzipiell möglich. Allerdings schreiben die Richtlinien der BA in Kapitel 2.1.5:
 > Für die Strukturierung der Arbeit [...] [sollten] nur im Ausnahmefall mehr als drei Dezimalstellen verwendet werden.
