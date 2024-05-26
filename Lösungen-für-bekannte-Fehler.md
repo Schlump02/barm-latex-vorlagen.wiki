@@ -1,11 +1,11 @@
-### Ausführung schlägt fehl
+## Ausführung schlägt fehl
 
 Die Ausführung kann fehlschlagen, wenn es Fehler im Dokument gibt oder das PDF-Dokument in einer anderen Anwendung (wie. z.B. dem Adobe Acrobat Reader) geöffnet ist.
 
 Alle dise Sonderzeichen: `# $ % ^ & _ { } ~ \` sollten immer mit einem `\` escaped werden, also `\# \$ \% \^{} \& \_ \{ \} \~{} \textbackslash{}`. Dies gilt auch für die bib.
 - Falls dies die Fehlerquelle war, sollte man unbedingt auch alle Dateien im `latex-cache`-Ordner löschen!
 
-#### LaTeX-Befehle werden nicht gefunden
+### LaTeX-Befehle werden nicht gefunden
 
 Falls nach der Installation von MikTeX unter Windows die Befehle `pdflatex` etc. nicht funktionieren, muss warscheinlich noch der Installationspfad von MikTex zu den Umgebungsvariablen hinzugefügt werden, damit das Betriebssystem auch weiß, wo es die ausführbaren Dateien zu den Befehlen finden kann. Dies sollte bei der Installation von MikTex automatisch passieren, aber falls sich die Befehle auch nach einem Systemneustart nicht ausführen lassen, kann man folgende Schritte befolgen;
  - Den Installationsordner von MikTex finden (üblicherweise in `C:\Programme` oder `C:\Users\nutzername\AppData\Local\Programs`)
