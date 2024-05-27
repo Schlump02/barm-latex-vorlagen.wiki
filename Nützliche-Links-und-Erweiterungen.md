@@ -3,7 +3,7 @@
 Tabellen können mit [tablesgenerator.com](https://www.tablesgenerator.com/latex_tables) einfach erstellt und formatiert werden. Folgende Schritte werden benötigt, um den BA-Vorgaben zu entsprechen:
 - den `\listedtable`-Befehl nutzen, wie in der `demoSection.tex`gezeigt
   - Der von der Webseite generierte Tabelleninhalt kann einfach eingefügt werden; also alles von `\begin{tabular}` bis `\end{tabular}`
-  - den Rest <strong>nicht</strong> einfügen, sonst kann es zu Fehlern kommen
+  - den Rest <u>nicht</u> einfügen, sonst kann es zu Fehlern kommen
 
 falls der `\listedtable`-Befehl nicht genutzt werden soll:
 - die Option ***Caption below*** im Drop-Down-Menü unterhalb des Textfeldes auswählen
