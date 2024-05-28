@@ -4,7 +4,7 @@ Die Ausführung kann fehlschlagen, wenn es Fehler im Dokument gibt oder das PDF-
 
 Alle dise Sonderzeichen: `# $ % ^ & _ { } ~ \` sollten immer mit einem `\` escaped werden, also `\# \$ \% \^{} \& \_ \{ \} \~{} \textbackslash{}`. Dies gilt auch für die bib.
 Zeichen wie < und > müssen hingegen inerhalb des `\verb|...|`-Befehls getippt werden.
-- Falls dies die Fehlerquelle war, sollte man unbedingt auch alle Dateien im `latex-cache`-Ordner löschen! (insb. die `.bbl`-Datei)
+- Falls dies die Fehlerquelle war, sollten unbedingt auch alle Dateien im `latex-cache`-Ordner gelöscht werden! (insb. die `.bbl`-Datei)
 
 ### LaTeX-Befehle werden nicht gefunden
 
