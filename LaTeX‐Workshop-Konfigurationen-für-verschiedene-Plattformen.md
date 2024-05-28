@@ -70,12 +70,19 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
     "latex-workshop.message.latexlog.exclude": [".*"],
     "latex-workshop.latex.tools": [
         {
+            "name": "mkdir",
+            "command": "mkdir",
+            "args": [
+                "latex-cache"
+            ],
+            "env": {}
+        },
+        {
             "name": "pdflatex",
             "command": "pdflatex",
             "args": [
                 "-synctex=1",
                 "-interaction=nonstopmode",
-                "-aux-directory=latex-cache",
                 "-output-directory=latex-cache",
                 "-file-line-error",
                 "%DOC%"
