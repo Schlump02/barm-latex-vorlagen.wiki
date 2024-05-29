@@ -73,6 +73,7 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
             "name": "mkdir",
             "command": "mkdir",
             "args": [
+                "-p",
                 "latex-cache"
             ],
             "env": {}
@@ -216,6 +217,7 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
             "name": "mkdir",
             "command": "mkdir",
             "args": [
+                "-p",
                 "latex-cache"
             ],
             "env": {}
