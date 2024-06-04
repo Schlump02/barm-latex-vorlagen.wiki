@@ -42,8 +42,7 @@ Die Strukturierung und Untergliederung der Arbeit sollte mit dem akademischen Be
 \newcommand{\subsubsubsubsection}[1]{%
     \refstepcounter{subsubsubsubsection}%
     \addcontentsline{toc}{subparagraph}{\protect\numberline{\thesubsubsubsubsection}#1}%
-    \subparagraph*{\thesubsubsubsubsection\hspace{0.5em}\parbox[t]{\subsubsubsubsectionwidth}{#1}\nopagebreak}%
-    \leavevmode\\ [1em]
+    \subparagraph*{\thesubsubsubsubsection\hspace{0.5em}\parbox[t]{\subsubsubsubsectionwidth}{#1\\ }\nopagebreak}%
 }
 % set heading fontsize, font family (Times New Roman) and line spacing
 \subparagraphfont{\fontsize{12}{14.4}\selectfont\fontfamily{ptm}\selectfont}
