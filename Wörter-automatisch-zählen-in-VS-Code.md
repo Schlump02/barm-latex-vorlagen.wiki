@@ -22,7 +22,7 @@ Spätestens nach einem Neustart von VS Code sollte bei jeder normalen LaTeX-Komp
 
 Zusätzlich oder stattdessen kann man auch die Wörteranzahl in einer CSV-Datei vortlaufend abspeichern. Dazu:
 
-1. im selben Ordner wie die `main.pdf` eine `word-counts.csv` erstellen und den Inhalt `tmp,text,quotes,footnotes` und einen Zeilenumbruch einfügen.
+1. im selben Ordner wie die `main.pdf` eine `word-counts.csv` erstellen und den Inhalt `tmp,text,quotes,footnotes,descriptions` und einen Zeilenumbruch einfügen.
 2. Den JSON-Content in der `settings.json` durch den untenstehenden erweitern:
    - [für Windows bzw. für Linux/macOS](https://github.com/Schlump02/barm-latex-vorlagen/wiki/LaTeX%E2%80%90Workshop-Konfigurationen-f%C3%BCr-verschiedene-Plattformen#w%C3%B6rterz%C3%A4hlen-in-eine-csv)
 3. nicht vergessen, den Befehl `"count words (concise)",` auch in `"latex-workshop.latex.recipes":` mit ins Rezept zu schreiben.
