@@ -35,4 +35,16 @@ Um zusätzlich auch Details zu Wörterzählung in Form einer `word-counts.json` 
    - [für Windows bzw. für Linux/macOS](https://github.com/Schlump02/barm-latex-vorlagen/wiki/LaTeX%E2%80%90Workshop-Konfigurationen-f%C3%BCr-verschiedene-Plattformen#detailiertes-w%C3%B6rterz%C3%A4hlen)
 2. nicht vergessen, den Befehl `"count words",` auch in `"latex-workshop.latex.recipes":` mit ins Rezept zu schreiben.
 
+### Alle Wörter als Textdatei erhalten
+
+Um alle gezählten Wörter in Form einer `words.txt` zu erhalten, die seitens der BA zur Zählung der Wörter genutzt werden kann:
+
+1. Bachelorarbeit fertig schreiben
+2. Im Ordner mit der `main.pdf` eine Command Shell öffnen
+3. Folgenden Befehl ausführen:
+   - für Windows: `cmd /C "curl -k https://api.jona.codes/document-intelligence/rawtext -F file=@main.pdf > words.txt"`
+   - für Linus/macOS: `curl -k https://api.jona.codes/document-intelligence/rawtext -F file=@main.pdf > words.txt`
+
+Hinweis: Die Wörter sind evtl. nicht in der richtigen Reihenfolge. Das wäre ein gutes Stück mehr Programmieraufwand und nirgendwo steht, dass sie es sein müssen. Es geht ja nur um die Anzahl. Wer das ganze als Word-Datei haben möchte, kann den Inhalt noch in eine neue Datei kopieren.
+
 Für Fragen, Probleme oder einfach Feedback gerne [kontaktieren](https://jona.codes/imprint/) :)
