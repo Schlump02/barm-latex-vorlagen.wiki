@@ -1,7 +1,7 @@
 Wenn die Vorlagen aus diesem Repo genutzt werden und das Setup mit VS Code so wie in der README beschrieben durchgeführt wurde, kann durch einige kleine Änderungen ein Algorithmus zum Zählen der Wörter im PDF automatisch genutzt werden.
 
 > [!TIP]
-> Der gleiche Algorithmus kann auch zum Ausprobieren auf [dieser](https://barm.jona.codes) Webseite genutzt werden. Dort finden sich auch Nutzungs- und Kontakthinweise.
+> Der gleiche Algorithmus kann auch auf [dieser](https://barm.jona.codes) Webseite genutzt werden. Dort finden sich auch Nutzungs- und Kontakthinweise.
 
 ## Setup
 ### simples Wörterzählen
