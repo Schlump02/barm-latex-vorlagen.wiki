@@ -35,9 +35,9 @@ Um zusätzlich auch Details zu Wörterzählung in Form einer `word-counts.json` 
    - [für Windows bzw. für Linux/macOS](https://github.com/Schlump02/barm-latex-vorlagen/wiki/LaTeX%E2%80%90Workshop-Konfigurationen-f%C3%BCr-verschiedene-Plattformen#detailiertes-w%C3%B6rterz%C3%A4hlen)
 2. nicht vergessen, den Befehl `"count words",` auch in `"latex-workshop.latex.recipes":` mit ins Rezept zu schreiben.
 
-### Alle Wörter als Textdatei erhalten
+### Alle Wörter im Fließztext als Textdatei erhalten
 
-Um alle gezählten Wörter in Form einer `words.txt` zu erhalten, die seitens der BA zur Zählung der Wörter genutzt werden kann:
+Um alle gezählten Wörter in Form einer `words.txt` zu erhalten, die seitens der BA zur Zählung der Wörter exkl. Zitate etc. genutzt werden kann:
 
 1. Bachelorarbeit fertig schreiben.
 2. Im Ordner mit der `main.pdf` eine Command Shell öffnen.
