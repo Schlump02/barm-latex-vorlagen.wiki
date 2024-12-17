@@ -45,7 +45,7 @@ Um alle gezählten Wörter in Form einer `words.txt` zu erhalten, die seitens de
    - für Windows: `cmd /C "curl -k https://api.jona.codes/document-intelligence/rawtext -F file=@main.pdf > words.txt"`
    - für Linus/macOS: `curl -k https://api.jona.codes/document-intelligence/rawtext -F file=@main.pdf > words.txt`
 
-Wer das ganze als Word-Datei haben möchte, kann den Inhalt noch in eine neue Datei kopieren.
+Wer das Ganze als Word-Datei haben möchte, kann den Inhalt noch in eine neue Datei kopieren.
 
 
 Für Fragen, Probleme oder einfach Feedback gerne [kontaktieren](https://jona.codes/imprint/) :)
