@@ -1,4 +1,4 @@
-Auf dieser Seite sind verschiedene Konfigurationen für die Extension LaTeX-Workshop aufgelistet.
+Auf dieser Seite sind verschiedene Konfigurationen für die VS Code Extension LaTeX-Workshop aufgelistet.
 
 ## Grundsätzliches Setup
 
