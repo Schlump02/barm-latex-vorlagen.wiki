@@ -292,6 +292,7 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
 
 ### für Windows
 
+zusätzlich zum bestehenden JSON-Content:
 ```json
 ,
         {
@@ -307,6 +308,7 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
 
 ### für Linux/macOS
 
+zusätzlich zum bestehenden JSON-Content:
 ```json
 ,
         {
@@ -320,10 +322,11 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
         }
 ```
 
-## detailiertes Wörterzählen (JSON)
+## detailliertes Wörterzählen (JSON)
 
 ### für Windows
 
+zusätzlich zum bestehenden JSON-Content:
 ```json
 ,
         {
@@ -339,6 +342,7 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
 
 ### für Linux/macOS
 
+zusätzlich zum bestehenden JSON-Content:
 ```json
 ,
         {
