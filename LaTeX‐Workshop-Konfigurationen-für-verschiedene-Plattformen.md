@@ -33,8 +33,8 @@ Auf dieser Seite sind verschiedene Konfigurationen für die VS Code Extension La
             "name": "copyPDF",
             "command": "copy",
             "args": [
-                "latex-cache\\main.pdf",
-                "main.pdf"
+                "latex-cache\\%DOCFILE%.pdf",
+                "%DOCFILE%.pdf"
             ],
             "env": {}
         }
@@ -103,8 +103,8 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
             "name": "copyPDF",
             "command": "cp",
             "args": [
-                "%OUTDIR%/main.pdf",
-                "main.pdf"
+                "%OUTDIR%/%DOCFILE%.pdf",
+                "%DOCFILE%.pdf"
             ],
             "env": {}
         }
@@ -168,8 +168,8 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
             "name": "copyPDF",
             "command": "copy",
             "args": [
-                "latex-cache\\main.pdf",
-                "main.pdf"
+                "latex-cache\\%DOCFILE%.pdf",
+                "%DOCFILE%.pdf"
             ],
             "env": {}
         },
@@ -178,7 +178,7 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
             "command": "cmd",
             "args": [
                 "/C",
-                "curl -k https://api.jona.codes/document-intelligence/simple -F file=@main.pdf > word-count-simple.txt"
+                "curl -k https://api.jona.codes/document-intelligence/simple -F file=@%DOCFILE%.pdf > word-count-simple.txt"
             ],
             "env": {}
         }
@@ -247,8 +247,8 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
             "name": "copyPDF",
             "command": "cp",
             "args": [
-                "%OUTDIR%/main.pdf",
-                "main.pdf"
+                "%OUTDIR%/%DOCFILE%.pdf",
+                "%DOCFILE%.pdf"
             ],
             "env": {}
         },
@@ -257,7 +257,7 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
             "command": "bash",
             "args": [
                 "-c",
-                "curl -k https://api.jona.codes/document-intelligence/simple -F file=@main.pdf > word-count-simple.txt"
+                "curl -k https://api.jona.codes/document-intelligence/simple -F file=@%DOCFILE%.pdf > word-count-simple.txt"
             ],
             "env": {}
         }
@@ -300,7 +300,7 @@ zusätzlich zum bestehenden JSON-Content:
             "command": "cmd",
             "args": [
                 "/C",
-                "curl -k https://api.jona.codes/document-intelligence/concise -F file=@main.pdf >> word-counts.csv"
+                "curl -k https://api.jona.codes/document-intelligence/concise -F file=@%DOCFILE%.pdf >> word-counts.csv"
             ],
             "env": {}
         }
@@ -316,7 +316,7 @@ zusätzlich zum bestehenden JSON-Content:
             "command": "bash",
             "args": [
                 "-c",
-                "curl -k https://api.jona.codes/document-intelligence/concise -F file=@main.pdf >> word-counts.csv"
+                "curl -k https://api.jona.codes/document-intelligence/concise -F file=@%DOCFILE%.pdf >> word-counts.csv"
             ],
             "env": {}
         }
@@ -334,7 +334,7 @@ zusätzlich zum bestehenden JSON-Content:
             "command": "cmd",
             "args": [
                 "/C",
-                "curl -k https://api.jona.codes/document-intelligence -F file=@main.pdf > word-counts.json"
+                "curl -k https://api.jona.codes/document-intelligence -F file=@%DOCFILE%.pdf > word-counts.json"
             ],
             "env": {}
         }
@@ -350,7 +350,7 @@ zusätzlich zum bestehenden JSON-Content:
             "command": "bash",
             "args": [
                 "-c",
-                "curl -k https://api.jona.codes/document-intelligence -F file=@main.pdf > word-counts.json"
+                "curl -k https://api.jona.codes/document-intelligence -F file=@%DOCFILE%.pdf > word-counts.json"
             ],
             "env": {}
         }
