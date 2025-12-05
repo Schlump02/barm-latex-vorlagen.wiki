@@ -67,7 +67,8 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
 ### Setup für Linux/macOS
 
 ```json
-    "latex-workshop.message.latexlog.exclude": [".*"],
+        "latex-workshop.message.latexlog.exclude": [".*"],
+    "latex-workshop.latex.outDir": "./latex-cache",
     "latex-workshop.latex.tools": [
         {
             "name": "mkdir",
@@ -84,17 +85,16 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
             "args": [
                 "-synctex=1",
                 "-interaction=nonstopmode",
-                "-output-directory=latex-cache",
                 "-file-line-error",
+                "-output-directory=%OUTDIR%",
                 "%DOC%"
-            ],
-            "env": {}
+            ]
         },
         {
             "name": "biber",
             "command": "biber",
             "args": [
-                "--output_directory=latex-cache",
+                "--output_directory=%OUTDIR%",
                 "%DOCFILE%"
             ],
             "env": {}
@@ -103,7 +103,7 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
             "name": "copyPDF",
             "command": "cp",
             "args": [
-                "latex-cache/main.pdf",
+                "%OUTDIR%/main.pdf",
                 "main.pdf"
             ],
             "env": {}
@@ -212,6 +212,7 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
 
 ```json
     "latex-workshop.message.latexlog.exclude": [".*"],
+    "latex-workshop.latex.outDir": "./latex-cache",
     "latex-workshop.latex.tools": [
         {
             "name": "mkdir",
@@ -228,17 +229,16 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
             "args": [
                 "-synctex=1",
                 "-interaction=nonstopmode",
-                "-output-directory=latex-cache",
                 "-file-line-error",
+                "-output-directory=%OUTDIR%",
                 "%DOC%"
-            ],
-            "env": {}
+            ]
         },
         {
             "name": "biber",
             "command": "biber",
             "args": [
-                "--output_directory=latex-cache",
+                "--output_directory=%OUTDIR%",
                 "%DOCFILE%"
             ],
             "env": {}
@@ -247,7 +247,7 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
             "name": "copyPDF",
             "command": "cp",
             "args": [
-                "latex-cache/main.pdf",
+                "%OUTDIR%/main.pdf",
                 "main.pdf"
             ],
             "env": {}
