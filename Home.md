@@ -4,4 +4,4 @@ Willkommen im Wiki zur LaTeX-Vorlage. Aktuell gibt es hier die folgenden Unterse
 - **Lösungen für bekannte Fehler** [hier](https://github.com/Schlump02/barm-latex-vorlagen/wiki/Lösungen-für-bekannte-Fehler)
 - **Nützliche Links und Erweiterungen** [hier](https://github.com/Schlump02/barm-latex-vorlagen/wiki/N%C3%BCtzliche-Links-und-Erweiterungen)
 - **Weitere Formatierungsmöglichkeiten** [hier](https://github.com/Schlump02/barm-latex-vorlagen/wiki/Weitere-Formatierungsm%C3%B6glichkeiten)
-- **LaTeX‐Workshop Konfigurationen für verschiedene Plattformen** [hier](https://github.com/Schlump02/barm-latex-vorlagen/wiki/LaTeX%E2%80%90Workshop-Konfigurationen-f%C3%BCr-verschiedene-Plattformen)
+- **LaTeX‐Workshop (JSON) Konfigurationen für verschiedene Plattformen** [hier](https://github.com/Schlump02/barm-latex-vorlagen/wiki/LaTeX%E2%80%90Workshop-Konfigurationen-f%C3%BCr-verschiedene-Plattformen)
