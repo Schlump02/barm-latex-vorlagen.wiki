@@ -7,7 +7,7 @@ Auf dieser Seite sind verschiedene Konfigurationen für die VS Code Extension La
 ```json
 "latex-workshop.message.latexlog.exclude": [".*"],
     "latex-workshop.latex.outDir": "./latex-cache",
-    "latex-workshop.latex.autoClean.run": "onBuilt",
+    "latex-workshop.latex.autoClean.run": "onFailed",
     "latex-workshop.latex.clean.method": "glob",
     "latex-workshop.latex.clean.fileTypes": ["*"],
     "latex-workshop.latex.clean.subfolder.enabled": true,
@@ -69,14 +69,14 @@ Auf dieser Seite sind verschiedene Konfigurationen für die VS Code Extension La
 
 Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ biber ➞ pdflatex ➞ pdflatex ➞ copyPDF verwendet werden, welche zuvor definiert wurden. Es wird also die MikTex-Engine zum Erstellen der PDF-Datei ausgeführt, sobald die Änderungen gespeichert werden.
 
-Änderungen werden automatisch gespeichert, sobald sie für eine Sekunde nicht mehr bearbeitet wurden. Pop-Up LaTeX-Warnungen werden unterdrückt. LaTeX-Hilfsdateien werden im `latex-cache`-Ordner erzeugt. Der copyPDF-Befehl kopiert die fertige Datei an den gleichen Ort wie die `main.tex`. Nach der Ausführung wird der `latex-cache`-Ordner geleert.
+Änderungen werden automatisch gespeichert, sobald sie für eine Sekunde nicht mehr bearbeitet wurden. Pop-Up LaTeX-Warnungen werden unterdrückt. LaTeX-Hilfsdateien werden im `latex-cache`-Ordner erzeugt. Der copyPDF-Befehl kopiert die fertige Datei an den gleichen Ort wie die `main.tex`. Sollte die Ausführung fehlschlagen, wird der `latex-cache`-Ordner geleert.
 
 ### Setup für Linux/macOS
 
 ```json
 "latex-workshop.message.latexlog.exclude": [".*"],
     "latex-workshop.latex.outDir": "./latex-cache",
-    "latex-workshop.latex.autoClean.run": "onBuilt",
+    "latex-workshop.latex.autoClean.run": "onFailed",
     "latex-workshop.latex.clean.method": "glob",
     "latex-workshop.latex.clean.fileTypes": ["*"],
     "latex-workshop.latex.clean.subfolder.enabled": true,
@@ -146,7 +146,7 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
 
 Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ biber ➞ pdflatex ➞ pdflatex ➞ copyPDF verwendet werden, welche zuvor definiert wurden. Es wird also die MikTex-Engine zum Erstellen der PDF-Datei ausgeführt, sobald die Änderungen gespeichert werden.
 
-Änderungen werden automatisch gespeichert, sobald sie für eine Sekunde nicht mehr bearbeitet wurden. Pop-Up LaTeX-Warnungen werden unterdrückt. LaTeX-Hilfsdateien werden im `latex-cache`-Ordner erzeugt. Der copyPDF-Befehl kopiert die fertige Datei an den gleichen Ort wie die `main.tex`. Nach der Ausführung wird der `latex-cache`-Ordner geleert.
+Änderungen werden automatisch gespeichert, sobald sie für eine Sekunde nicht mehr bearbeitet wurden. Pop-Up LaTeX-Warnungen werden unterdrückt. LaTeX-Hilfsdateien werden im `latex-cache`-Ordner erzeugt. Der copyPDF-Befehl kopiert die fertige Datei an den gleichen Ort wie die `main.tex`. Sollte die Ausführung fehlschlagen, wird der `latex-cache`-Ordner geleert.
 
 ## simples Wörterzählen
 
@@ -157,7 +157,7 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
 ```json
 "latex-workshop.message.latexlog.exclude": [".*"],
     "latex-workshop.latex.outDir": "./latex-cache",
-    "latex-workshop.latex.autoClean.run": "onBuilt",
+    "latex-workshop.latex.autoClean.run": "onFailed",
     "latex-workshop.latex.clean.method": "glob",
     "latex-workshop.latex.clean.fileTypes": ["*"],
     "latex-workshop.latex.clean.subfolder.enabled": true,
@@ -233,7 +233,7 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
 ```json
 "latex-workshop.message.latexlog.exclude": [".*"],
     "latex-workshop.latex.outDir": "./latex-cache",
-    "latex-workshop.latex.autoClean.run": "onBuilt",
+    "latex-workshop.latex.autoClean.run": "onFailed",
     "latex-workshop.latex.clean.method": "glob",
     "latex-workshop.latex.clean.fileTypes": ["*"],
     "latex-workshop.latex.clean.subfolder.enabled": true,
