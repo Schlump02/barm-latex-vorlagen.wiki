@@ -1,4 +1,4 @@
-Auf dieser Seite sind verschiedene Konfigurationen für die VS Code Extension LaTeX-Workshop aufgelistet. Viele weitere Möglichkeiten werden in der [https://github.com/James-Yu/LaTeX-Workshop/wiki/Compile](Doku) beschrieben.
+Auf dieser Seite sind verschiedene Konfigurationen für die VS Code Extension LaTeX-Workshop aufgelistet. Viele weitere Möglichkeiten werden in der [Doku](https://github.com/James-Yu/LaTeX-Workshop/wiki/Compile) beschrieben.
 
 ## Grundsätzliches Setup
 
