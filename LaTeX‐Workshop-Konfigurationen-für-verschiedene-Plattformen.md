@@ -350,6 +350,8 @@ zusätzlich zum bestehenden JSON-Content:
 
 ## detailliertes Wörterzählen (JSON)
 
+[Doku](https://github.com/Schlump02/barm-latex-vorlagen/wiki/W%C3%B6rter-automatisch-z%C3%A4hlen-in-VS-Code)
+
 ### für Windows
 
 zusätzlich zum bestehenden JSON-Content:
