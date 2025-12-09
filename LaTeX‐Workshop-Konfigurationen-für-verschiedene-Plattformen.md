@@ -5,7 +5,7 @@ Auf dieser Seite sind verschiedene Konfigurationen für die VS Code Extension La
 ### Setup für Windows
 
 ```json
-    "latex-workshop.message.latexlog.exclude": [".*"],
+"latex-workshop.message.latexlog.exclude": [".*"],
     "latex-workshop.latex.outDir": "./latex-cache",
     "latex-workshop.latex.autoClean.run": "onBuilt",
     "latex-workshop.latex.clean.method": "glob",
@@ -74,7 +74,7 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
 ### Setup für Linux/macOS
 
 ```json
-        "latex-workshop.message.latexlog.exclude": [".*"],
+"latex-workshop.message.latexlog.exclude": [".*"],
     "latex-workshop.latex.outDir": "./latex-cache",
     "latex-workshop.latex.autoClean.run": "onBuilt",
     "latex-workshop.latex.clean.method": "glob",
@@ -153,7 +153,7 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
 ### für Windows
 
 ```json
-    "latex-workshop.message.latexlog.exclude": [".*"],
+"latex-workshop.message.latexlog.exclude": [".*"],
     "latex-workshop.latex.outDir": "./latex-cache",
     "latex-workshop.latex.autoClean.run": "onBuilt",
     "latex-workshop.latex.clean.method": "glob",
@@ -229,7 +229,7 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
 ### für Linux/macOS
 
 ```json
-    "latex-workshop.message.latexlog.exclude": [".*"],
+"latex-workshop.message.latexlog.exclude": [".*"],
     "latex-workshop.latex.outDir": "./latex-cache",
     "latex-workshop.latex.autoClean.run": "onBuilt",
     "latex-workshop.latex.clean.method": "glob",
