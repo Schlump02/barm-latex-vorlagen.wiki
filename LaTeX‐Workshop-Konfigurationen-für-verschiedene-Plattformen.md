@@ -97,6 +97,7 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
                 "-synctex=1",
                 "-interaction=nonstopmode",
                 "-file-line-error",
+                "-aux-directory=%OUTDIR%",
                 "-output-directory=%OUTDIR%",
                 "%DOC%"
             ]
@@ -254,6 +255,7 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
                 "-synctex=1",
                 "-interaction=nonstopmode",
                 "-file-line-error",
+                "-aux-directory=%OUTDIR%",
                 "-output-directory=%OUTDIR%",
                 "%DOC%"
             ]
