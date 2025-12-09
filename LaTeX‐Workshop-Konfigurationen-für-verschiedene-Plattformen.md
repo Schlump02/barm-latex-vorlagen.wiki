@@ -150,6 +150,8 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
 
 ## simples Wörterzählen
 
+[Doku](https://github.com/Schlump02/barm-latex-vorlagen/wiki/W%C3%B6rter-automatisch-z%C3%A4hlen-in-VS-Code)
+
 ### für Windows
 
 ```json
@@ -311,6 +313,8 @@ Im JSON wird festgelegt, dass bei jeder Ausführung die Befehle pdflatex ➞ bib
 ```
 
 ## Wörterzählen in eine CSV
+
+[Doku](https://github.com/Schlump02/barm-latex-vorlagen/wiki/W%C3%B6rter-automatisch-z%C3%A4hlen-in-VS-Code)
 
 ### für Windows
 
