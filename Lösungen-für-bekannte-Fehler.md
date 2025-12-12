@@ -5,7 +5,12 @@ Die Ausführung kann fehlschlagen, wenn es Fehler im Dokument gibt oder das PDF-
 Alle diese Sonderzeichen: `# $ % ^ & _ { } ~ \` sollten immer mit einem `\` escaped werden, also `\# \$ \% \^{} \& \_ \{ \} \~{} \textbackslash`. Dies gilt auch für die bib.
 - Falls dies die Fehlerquelle war, sollten unbedingt auch alle Dateien im `latex-cache`-Ordner gelöscht werden! (insb. die `.bbl`-Datei)
 
+- `File main.bcf not found! `: der Befehl `biber` schlägt fehl, weil das Dokument nicht `\usepackage[backend=biber, style=apa6]{biblatex}` enthält.
 
+## Probleme mit MiKTeX
+
+- `major issue: bis jetzt haben sie noch nicht nach Updates gesucht`: das Programm MiKTeX Console öffnen und unter dem Menü "Updates" nach Updates suchen und ggf. installieren. Darauf achten, dass die Verbindung zum MiKTeX-Paketserver im Internet nicht über eine VPN / einen Proxy läuft.
+- `MiKTeX Console is already running`: zum Ordner `C:/Users/NutzerName` navigieren und die Datei `miktex-console.lock` löschen.
 
 ### LaTeX-Befehle werden nicht gefunden
 
