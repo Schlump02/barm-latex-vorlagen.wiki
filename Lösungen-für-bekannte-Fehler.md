@@ -9,7 +9,7 @@
 - `major issue: bis jetzt haben sie noch nicht nach Updates gesucht`: das Programm MiKTeX Console öffnen und unter dem Menü "Updates" nach Updates suchen und ggf. installieren. Darauf achten, dass die Verbindung zum MiKTeX-Paketserver im Internet nicht über eine VPN / einen Proxy läuft.
 - `MiKTeX Console is already running`: zum Ordner `C:/Users/NutzerName` navigieren und die Datei `miktex-console.lock` löschen.
 
-### LaTeX-Befehle werden nicht gefunden
+### LaTeX-Konsolenbefehle werden nicht gefunden
 
 Falls nach der Installation von MiKTeX unter Windows die Befehle `pdflatex` etc. nicht funktionieren, muss wahrscheinlich noch der Installationspfad von MiKTex zu den Umgebungsvariablen hinzugefügt werden, damit das Betriebssystem auch weiß, wo es die ausführbaren Dateien zu den Befehlen finden kann. Dies sollte bei der Installation von MiKTex automatisch passieren, aber falls sich die Befehle auch nach einem Systemneustart nicht ausführen lassen, kann man folgende Schritte befolgen;
  - Den Installationsordner von MiKTex finden (üblicherweise in `C:\Programme` oder `C:\Users\nutzername\AppData\Local\Programs`)
