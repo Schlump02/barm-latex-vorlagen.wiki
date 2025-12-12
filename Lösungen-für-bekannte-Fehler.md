@@ -6,7 +6,7 @@
 
 ## Probleme mit MiKTeX
 
-- `major issue: bis jetzt haben sie noch nicht nach Updates gesucht`: das Programm MiKTeX Console öffnen und unter dem Menü "Updates" nach Updates suchen und ggf. installieren. Darauf achten, dass die Verbindung zum MiKTeX-Paketserver im Internet nicht über eine VPN / einen Proxy läuft.
+- `fatal issue: bis jetzt haben sie noch nicht nach Major Updates gesucht`: das Programm MiKTeX Console öffnen und unter dem Menü "Updates" nach Updates suchen und ggf. installieren. Darauf achten, dass die Verbindung zum MiKTeX-Paketserver im Internet nicht über eine VPN / einen Proxy läuft.
 - `MiKTeX Console is already running`: zum Ordner `C:/Users/NutzerName` navigieren und die Datei `miktex-console.lock` löschen.
 
 ### LaTeX-Konsolenbefehle werden nicht gefunden
